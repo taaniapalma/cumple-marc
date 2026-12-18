@@ -1,0 +1,340 @@
+{
+  "id": "overworld",
+  "name": "Campus Nevado · Cumple de Marc",
+  "tilesetKey": "tileset_overworld",
+  "width": 32,
+  "height": 24,
+  "playerStart": {
+    "x": 4,
+    "y": 7,
+    "facing": "down"
+  },
+  "ground": [
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
+    [0, 0, 0, 0, 2, 0, 0, 1, 0, 0, 1, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 26, 26, 26, 26, 26, 26, 26, 26, 0, 0, 0],
+    [0, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 26, 26, 26, 26, 26, 26, 26, 26, 0, 1, 0],
+    [0, 0, 1, 0, 2, 0, 1, 0, 0, 1, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 26, 26, 26, 26, 26, 26, 26, 26, 0, 0, 0],
+    [0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 26, 26, 26, 26, 26, 26, 26, 26, 0, 0, 0],
+    [0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0],
+    [0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0],
+    [0, 1, 0, 1, 0, 0, 1, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 6, 6, 6, 0, 1, 0, 1, 0, 1, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 1, 3, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 6, 6, 6, 0, 1, 0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 14, 14, 14, 2, 2, 2, 2, 2, 2, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 14, 14, 14, 2, 2, 2, 2, 2, 2, 0, 0, 0],
+    [0, 1, 0, 0, 2, 0, 0, 0, 2, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+    [0, 0, 0, 0, 2, 2, 2, 2, 2, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 6, 6, 6, 0, 1, 0, 1, 0, 0, 0, 0, 0],
+    [0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "objects": [
+    [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+    [4, 58, -1, -1, -1, -1, -1, -1, 5, 4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 58, -1, 4],
+    [4, -1, 9, 9, 9, 9, 9, 9, -1, -1, 58, -1, 16, 16, 16, 16, 16, 16, 16, 16, -1, 21, 21, 21, 21, 21, 21, 21, 21, -1, -1, 4],
+    [4, -1, 8, 8, 8, 8, 8, 8, -1, -1, -1, -1, 17, 20, 20, 20, 20, 20, 20, 17, -1, 22, 22, 25, 25, 25, 25, 22, 22, -1, 60, 4],
+    [4, 62, 10, 11, 10, 10, 11, 10, -1, 5, -1, -1, 17, 18, 17, 18, 18, 17, 18, 17, 63, 22, 23, 23, 22, 22, 23, 23, 22, -1, -1, 4],
+    [4, 7, 10, 10, 12, 10, 10, 10, 7, -1, -1, -1, 17, 18, 17, 19, 17, 17, 18, 17, -1, 22, 23, 22, 24, 24, 22, 23, 22, -1, 5, 4],
+    [4, -1, -1, -1, -1, -1, -1, 59, -1, -1, -1, -1, 27, 13, -1, -1, -1, -1, -1, 27, -1, 27, 13, -1, -1, -1, -1, -1, 27, -1, -1, 4],
+    [4, -1, 5, -1, -1, -1, -1, -1, 57, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 4],
+    [4, 60, -1, -1, -1, -1, -1, -1, -1, -1, 15, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 5, 4],
+    [4, -1, -1, -1, -1, -1, -1, 56, -1, -1, -1, -1, 56, -1, -1, -1, -1, -1, -1, 56, -1, -1, -1, -1, -1, -1, -1, -1, -1, 56, -1, 4],
+    [4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 4],
+    [4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 4],
+    [4, 58, -1, 7, 7, 7, -1, -1, -1, 56, 15, -1, -1, -1, -1, -1, 15, 56, -1, -1, 5, -1, 60, -1, -1, -1, -1, 5, -1, 58, -1, 4],
+    [4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 7, 7, 7, 7, 7, 7, -1, -1, 4],
+    [4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 61, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 5, -1, 4],
+    [4, -1, 49, 49, 49, 49, 49, 49, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 5, -1, 4],
+    [4, -1, 48, 48, 48, 48, 48, 48, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 56, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 4],
+    [4, 62, 10, 11, 10, 10, 11, 10, -1, 13, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 4],
+    [4, 5, 10, 10, 12, 10, 10, 10, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 5, -1, 4],
+    [4, -1, -1, -1, -1, -1, -1, 59, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 56, -1, -1, -1, -1, -1, -1, -1, -1, -1, 5, -1, 4],
+    [4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 57, -1, -1, -1, -1, 15, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 4],
+    [4, 60, -1, -1, -1, -1, -1, -1, 5, -1, -1, -1, 58, -1, -1, -1, 4, -1, 58, -1, -1, -1, -1, 7, 7, 7, 7, 7, 7, -1, -1, 4],
+    [4, -1, -1, 5, -1, -1, -1, -1, -1, -1, 60, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 5, -1, -1, 58, -1, -1, -1, 60, -1, 4],
+    [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  ],
+  "labels": [
+    {
+      "text": "ESCOLA D'ENGINYERIA",
+      "tileX": 16,
+      "tileY": 3.5,
+      "style": "grey"
+    },
+    {
+      "text": "SAF · GIMNASIO",
+      "tileX": 25,
+      "tileY": 3.5,
+      "style": "gym"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "cat_mato",
+      "name": "Mató",
+      "spriteKey": "cat_mato",
+      "portraitKey": "portrait_mato",
+      "isCat": true,
+      "catVoiceVariant": 1,
+      "dynamicLocation": true,
+      "x": 24,
+      "y": 16,
+      "facing": "right",
+      "dialogueId": "mato_escaped_no_treats",
+      "conditionalDialogues": [
+        {
+          "requireFlags": ["has_mato_treats"],
+          "forbidFlags": ["mission_casa_done"],
+          "dialogueId": "mato_escaped_catch"
+        }
+      ],
+      "questIndicator": {
+        "forbidFlags": ["mission_casa_done"]
+      },
+      "speed": 1.75,
+      "patrol": [
+        { "direction": "right", "steps": 3, "pause": 2.2 },
+        { "direction": "down", "steps": 2, "pause": 2.6 },
+        { "direction": "left", "steps": 3, "pause": 2.2 },
+        { "direction": "up", "steps": 2, "pause": 2.8 }
+      ]
+    },
+    {
+      "id": "npc_novia",
+      "name": "Tania ♥",
+      "spriteKey": "npc_novia",
+      "portraitKey": "portrait_tania",
+      "x": 11,
+      "y": 17,
+      "facing": "right",
+      "dialogueId": "tania_intro",
+      "conditionalDialogues": [
+        {
+          "requireFlags": ["finale_seen"],
+          "dialogueId": "tania_after_gift"
+        },
+        {
+          "requireFlags": ["mission_casa_done", "mission_abuela_done", "mission_saf_done", "mission_enginyeria_done"],
+          "dialogueId": "tania_ready_chest"
+        }
+      ],
+      "questIndicator": {
+        "forbidFlags": ["talked_tania"]
+      },
+      "speed": 1.5,
+      "patrol": [
+        { "direction": "right", "steps": 4, "pause": 2.8 },
+        { "direction": "left", "steps": 4, "pause": 3.0 }
+      ]
+    },
+    {
+      "id": "npc_alexandra",
+      "name": "Alexandra",
+      "spriteKey": "npc_alexandra",
+      "x": 12,
+      "y": 7,
+      "facing": "right",
+      "dialogueId": "alexandra_outside_intro",
+      "conditionalDialogues": [
+        {
+          "requireFlags": ["mission_enginyeria_done"],
+          "dialogueId": "alexandra_outside_done"
+        }
+      ],
+      "speed": 1.65,
+      "patrol": [
+        { "direction": "right", "steps": 2, "pause": 2.6 },
+        { "direction": "down", "steps": 1, "pause": 2.2 },
+        { "direction": "left", "steps": 2, "pause": 2.8 },
+        { "direction": "up", "steps": 1, "pause": 2.4 }
+      ]
+    },
+    {
+      "id": "npc_tommi",
+      "name": "Tommi",
+      "spriteKey": "npc_tommi",
+      "x": 16,
+      "y": 7,
+      "facing": "down",
+      "dialogueId": "tommi_outside_intro",
+      "conditionalDialogues": [
+        {
+          "requireFlags": ["mission_enginyeria_done"],
+          "dialogueId": "tommi_outside_done"
+        }
+      ],
+      "speed": 1.65,
+      "patrol": [
+        { "direction": "right", "steps": 2, "pause": 2.4 },
+        { "direction": "down", "steps": 2, "pause": 2.8 },
+        { "direction": "left", "steps": 2, "pause": 2.4 },
+        { "direction": "up", "steps": 2, "pause": 2.5 }
+      ]
+    },
+    {
+      "id": "npc_isa",
+      "name": "Isa",
+      "spriteKey": "npc_isa",
+      "portraitKey": "portrait_isa",
+      "x": 23,
+      "y": 10,
+      "facing": "right",
+      "dialogueId": "isa_birthday",
+      "speed": 1.6,
+      "patrol": [
+        { "direction": "right", "steps": 3, "pause": 2.6 },
+        { "direction": "down", "steps": 1, "pause": 2.2 },
+        { "direction": "left", "steps": 3, "pause": 2.8 },
+        { "direction": "up", "steps": 1, "pause": 2.4 }
+      ]
+    }
+  ],
+  "chests": [
+    {
+      "id": "gift_chest_1",
+      "spriteKey": "chest",
+      "x": 28,
+      "y": 17,
+      "dialogueId": "gift_chest_open",
+      "alreadyOpenedDialogueId": "gift_chest_empty",
+      "requiresAllMissions": true,
+      "lockedDialogueId": "gift_chest_locked",
+      "triggersEnding": true
+    }
+  ],
+  "props": [
+    {
+      "id": "prop_abuela_flowers",
+      "name": "Ramo de Flores",
+      "spriteKey": "prop_flowers",
+      "x": 16,
+      "y": 15,
+      "dialogueId": "abuela_flowers_pickup",
+      "solid": true,
+      "collectible": true,
+      "setsFlags": ["has_abuela_flowers"],
+      "questIndicator": {
+        "requireFlags": ["abuela_quest_started"],
+        "forbidFlags": ["has_abuela_flowers"]
+      },
+      "grantItem": {
+        "id": "abuela_flowers",
+        "name": "Ramo de Flores Frescas",
+        "category": "item",
+        "description": "Un ramo de flores recogido en la plaza para la Iaia.",
+        "icon": "💐"
+      }
+    }
+  ],
+  "signs": [
+    {
+      "id": "enginyeria_sign",
+      "x": 13,
+      "y": 6,
+      "dialogueId": "enginyeria_sign"
+    },
+    {
+      "id": "saf_sign",
+      "x": 22,
+      "y": 6,
+      "dialogueId": "saf_sign"
+    },
+    {
+      "id": "campus_sign",
+      "x": 9,
+      "y": 17,
+      "dialogueId": "campus_sign"
+    },
+    {
+      "id": "bench_left",
+      "x": 10,
+      "y": 12,
+      "dialogueId": "flavor_bench"
+    },
+    {
+      "id": "snowman_casa",
+      "x": 8,
+      "y": 7,
+      "dialogueId": "flavor_snowman"
+    },
+    {
+      "id": "snowman_park",
+      "x": 11,
+      "y": 20,
+      "dialogueId": "flavor_snowman"
+    },
+    {
+      "id": "fountain_plaza",
+      "x": 13,
+      "y": 14,
+      "dialogueId": "flavor_fountain"
+    },
+    {
+      "id": "mailbox_casa",
+      "x": 7,
+      "y": 6,
+      "dialogueId": "flavor_mailbox_casa"
+    },
+    {
+      "id": "mailbox_iaia",
+      "x": 7,
+      "y": 19,
+      "dialogueId": "flavor_mailbox_iaia"
+    },
+    {
+      "id": "bikerack_campus",
+      "x": 20,
+      "y": 4,
+      "dialogueId": "flavor_bikerack"
+    }
+  ],
+  "warps": [
+    {
+      "x": 4,
+      "y": 5,
+      "targetMapId": "casa_interior",
+      "targetX": 7,
+      "targetY": 10,
+      "targetFacing": "up"
+    },
+    {
+      "x": 4,
+      "y": 18,
+      "targetMapId": "abuela_interior",
+      "targetX": 7,
+      "targetY": 10,
+      "targetFacing": "up"
+    },
+    {
+      "x": 15,
+      "y": 5,
+      "targetMapId": "enginyeria_interior",
+      "targetX": 7,
+      "targetY": 10,
+      "targetFacing": "up"
+    },
+    {
+      "x": 24,
+      "y": 5,
+      "targetMapId": "saf_interior",
+      "targetX": 7,
+      "targetY": 10,
+      "targetFacing": "up"
+    },
+    {
+      "x": 25,
+      "y": 5,
+      "targetMapId": "saf_interior",
+      "targetX": 7,
+      "targetY": 10,
+      "targetFacing": "up"
+    }
+  ]
+}

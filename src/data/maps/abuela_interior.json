@@ -1,0 +1,132 @@
+{
+  "id": "abuela_interior",
+  "name": "Casa de la Iaia",
+  "tilesetKey": "tileset_overworld",
+  "width": 15,
+  "height": 13,
+  "playerStart": {
+    "x": 7,
+    "y": 10,
+    "facing": "up"
+  },
+  "ground": [
+    [29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29],
+    [29, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 29],
+    [29, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 29],
+    [29, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 29],
+    [29, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 29],
+    [29, 50, 50, 50, 51, 51, 51, 51, 51, 51, 51, 50, 50, 50, 29],
+    [29, 50, 50, 50, 51, 51, 51, 51, 51, 51, 51, 50, 50, 50, 29],
+    [29, 50, 50, 50, 51, 51, 51, 51, 51, 51, 51, 50, 50, 50, 29],
+    [29, 50, 50, 50, 51, 51, 51, 51, 51, 51, 51, 50, 50, 50, 29],
+    [29, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 29],
+    [29, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 29],
+    [29, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 50, 29],
+    [29, 29, 29, 29, 29, 29, 29, 30, 29, 29, 29, 29, 29, 29, 29]
+  ],
+  "objects": [
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, 54, 36, 36, -1, -1, 53, 53, -1, -1, 36, 36, 54, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, 52, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 52, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, 53, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, 54, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 54, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]
+  ],
+  "npcs": [
+    {
+      "id": "npc_iaia",
+      "name": "Iaia",
+      "spriteKey": "npc_iaia",
+      "portraitKey": "portrait_iaia",
+      "x": 4,
+      "y": 4,
+      "facing": "down",
+      "dialogueId": "abuela_ask_flowers",
+      "conditionalDialogues": [
+        {
+          "requireFlags": ["mission_abuela_done"],
+          "dialogueId": "abuela_done"
+        },
+        {
+          "requireFlags": ["has_abuela_flowers"],
+          "forbidFlags": ["mission_abuela_done"],
+          "dialogueId": "abuela_deliver_flowers"
+        }
+      ],
+      "questIndicator": {
+        "forbidFlags": ["mission_abuela_done"]
+      },
+      "speed": 1.35,
+      "patrol": [
+        { "direction": "right", "steps": 3, "pause": 3.0 },
+        { "direction": "down", "steps": 1, "pause": 2.6 },
+        { "direction": "left", "steps": 3, "pause": 3.2 },
+        { "direction": "up", "steps": 1, "pause": 2.6 }
+      ]
+    },
+    {
+      "id": "cat_bonic",
+      "name": "Bonic",
+      "spriteKey": "cat_bonic",
+      "portraitKey": "portrait_bonic",
+      "isCat": true,
+      "catVoiceVariant": 2,
+      "x": 8,
+      "y": 6,
+      "facing": "right",
+      "dialogueId": "cat_bonic_abuela",
+      "conditionalDialogues": [
+        {
+          "requireFlags": ["mission_abuela_done"],
+          "dialogueId": "cat_bonic_happy"
+        }
+      ],
+      "speed": 1.45,
+      "patrol": [
+        { "direction": "right", "steps": 3, "pause": 2.4 },
+        { "direction": "down", "steps": 2, "pause": 2.8 },
+        { "direction": "left", "steps": 3, "pause": 2.4 },
+        { "direction": "up", "steps": 2, "pause": 2.6 }
+      ]
+    }
+  ],
+  "chests": [],
+  "props": [],
+  "signs": [
+    {
+      "id": "abuela_tea",
+      "x": 6,
+      "y": 1,
+      "dialogueId": "flavor_abuela_tea"
+    },
+    {
+      "id": "abuela_armchair",
+      "x": 1,
+      "y": 3,
+      "dialogueId": "flavor_abuela_armchair"
+    },
+    {
+      "id": "abuela_books",
+      "x": 2,
+      "y": 1,
+      "dialogueId": "flavor_abuela_books"
+    }
+  ],
+  "warps": [
+    {
+      "x": 7,
+      "y": 12,
+      "targetMapId": "overworld",
+      "targetX": 4,
+      "targetY": 20,
+      "targetFacing": "down"
+    }
+  ]
+}

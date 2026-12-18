@@ -1,0 +1,123 @@
+{
+  "id": "saf_interior",
+  "name": "SAF — Gimnasio",
+  "tilesetKey": "tileset_overworld",
+  "width": 15,
+  "height": 13,
+  "playerStart": {
+    "x": 7,
+    "y": 10,
+    "facing": "up"
+  },
+  "ground": [
+    [38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38, 38],
+    [38, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 38],
+    [38, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 38],
+    [38, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 38],
+    [38, 37, 37, 37, 37, 39, 39, 39, 39, 39, 37, 37, 37, 37, 38],
+    [38, 37, 37, 37, 37, 39, 39, 39, 39, 39, 37, 37, 37, 37, 38],
+    [38, 37, 37, 37, 37, 39, 39, 39, 39, 39, 37, 37, 37, 37, 38],
+    [38, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 38],
+    [38, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 38],
+    [38, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 38],
+    [38, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 38],
+    [38, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 37, 38],
+    [38, 38, 38, 38, 38, 38, 38, 30, 38, 38, 38, 38, 38, 38, 38]
+  ],
+  "objects": [
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, 42, 42, 42, -1, -1, -1, -1, -1, -1, -1, 40, 40, 40, -1],
+    [-1, -1, -1, 42, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 41, 41, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, 41, 41, -1, -1, -1, -1, -1, -1, -1, -1, 41, 41, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+    [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]
+  ],
+  "npcs": [
+    {
+      "id": "npc_aitana",
+      "name": "Aitana",
+      "spriteKey": "npc_aitana",
+      "x": 5,
+      "y": 4,
+      "facing": "right",
+      "dialogueId": "aitana_saf_ask",
+      "conditionalDialogues": [
+        {
+          "requireFlags": ["mission_saf_done"],
+          "dialogueId": "aitana_saf_done"
+        },
+        {
+          "requireFlags": ["saf_puzzle_solved"],
+          "forbidFlags": ["mission_saf_done"],
+          "dialogueId": "aitana_saf_validate"
+        }
+      ],
+      "questIndicator": {
+        "forbidFlags": ["mission_saf_done"]
+      },
+      "speed": 1.8,
+      "patrol": [
+        { "direction": "right", "steps": 4, "pause": 2.2 },
+        { "direction": "down", "steps": 2, "pause": 2.4 },
+        { "direction": "left", "steps": 4, "pause": 2.2 },
+        { "direction": "up", "steps": 2, "pause": 2.5 }
+      ]
+    }
+  ],
+  "chests": [],
+  "props": [
+    {
+      "id": "prop_dumbbell_rack",
+      "name": "Mancuernas SAF",
+      "spriteKey": "prop_dumbbells",
+      "x": 11,
+      "y": 4,
+      "dialogueId": "saf_rack_open",
+      "solid": true,
+      "collectible": false,
+      "specialAction": "open_dumbbell_puzzle",
+      "afterFlag": "saf_puzzle_solved",
+      "afterDialogueId": "saf_rack_already_ordered",
+      "questIndicator": {
+        "forbidFlags": ["saf_puzzle_solved"]
+      }
+    }
+  ],
+  "signs": [
+    {
+      "id": "saf_reception",
+      "x": 2,
+      "y": 2,
+      "dialogueId": "saf_reception"
+    },
+    {
+      "id": "saf_dumbbells",
+      "x": 12,
+      "y": 2,
+      "dialogueId": "saf_dumbbells"
+    },
+    {
+      "id": "saf_bench",
+      "x": 2,
+      "y": 8,
+      "dialogueId": "flavor_saf_bench"
+    }
+  ],
+  "warps": [
+    {
+      "x": 7,
+      "y": 12,
+      "targetMapId": "overworld",
+      "targetX": 24,
+      "targetY": 7,
+      "targetFacing": "down"
+    }
+  ]
+}
